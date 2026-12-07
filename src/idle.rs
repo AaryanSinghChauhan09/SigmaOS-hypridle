@@ -137,8 +137,8 @@ pub fn parse(text: &str) -> Result<HypridleConfig, IdleError> {
         if line.is_empty() {
             continue;
         }
-        if line.ends_with('{') {
-            let name = line[..line.len() - 1].trim().to_string();
+        if let Some(header) = line.strip_suffix('{') {
+            let name = header.trim().to_string();
             if !matches!(name.as_str(), "general" | "listener" | "listener_v2") {
                 return Err(IdleError::BadBlock(format!(
                     "line {}: unknown block '{name}'",
@@ -365,9 +365,9 @@ listener_v2 {
         assert!(parse("listener {\n timeout = 5\n}\n").is_err()); // no on-*
         assert!(parse("listener {\n timeout = x\n on-timeout = y\n}\n").is_err());
         assert!(parse("general {\n bogus = 1\n}\n").is_err());
-        assert!(
-            parse("listener {\n timeout = 5\n inhibit_timeout = 2\n on-timeout = y\n}\n").is_err()
-        );
+        let bad_v1 = parse("listener {\n timeout = 5\n inhibit_timeout = 2\n on-timeout = y\n}\n")
+            .expect("v1 inhibit_timeout is a validate() error, not parse()");
+        assert!(validate(&bad_v1).is_err());
     }
 
     #[test]
