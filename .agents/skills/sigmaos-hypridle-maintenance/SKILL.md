@@ -1,6 +1,6 @@
 ---
 name: sigmaos-hypridle-maintenance
-description: Maintain SigmaOS-hypridle (system): SigmaOS SigmaOS-hypridle component
+description: "Maintain SigmaOS-hypridle (system): SigmaOS SigmaOS-hypridle component"
 ---
 
 # SigmaOS-hypridle Maintenance & Parity Skill
