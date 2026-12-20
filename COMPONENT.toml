@@ -3,7 +3,7 @@ name = "SigmaOS-hypridle"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS SigmaOS-hypridle component"
+description = "hypridle — SigmaOS idle daemon config tool"
 upstream = []
 
 [contract]
