@@ -1,6 +1,6 @@
 # SigmaOS-hypridle
 
-SigmaOS SigmaOS-hypridle component
+hypridle — SigmaOS idle daemon config tool.
 
 ## Overview
 
