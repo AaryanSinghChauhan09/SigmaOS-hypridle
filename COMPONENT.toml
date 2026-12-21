@@ -7,7 +7,7 @@ description = "hypridle — SigmaOS idle daemon config tool"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-hypridle"]
 depends_on = []
 
 [maturity]
