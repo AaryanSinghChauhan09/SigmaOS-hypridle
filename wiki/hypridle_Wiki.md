@@ -4,7 +4,7 @@ hypridle — SigmaOS idle daemon config tool
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-hypridle`
 - **Maturity:** Implemented
 - **Language:** rust
 
