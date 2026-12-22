@@ -3,7 +3,7 @@ name = "sigmaos_hypridle"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS hypridle component SigmaOS-native component"
+description = "hypridle — SigmaOS idle daemon config tool"
 
 [dependencies]
 
