@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** hypridle — SigmaOS idle daemon config tool
+- **Description:** SigmaOS idle daemon config tool
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-hypridle` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

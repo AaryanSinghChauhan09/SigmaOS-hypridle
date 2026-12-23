@@ -1,10 +1,10 @@
 # SigmaOS-hypridle
 
-hypridle — SigmaOS idle daemon config tool.
+SigmaOS idle daemon config tool.
 
 ## Overview
 
-`SigmaOS-hypridle` — hypridle — SigmaOS idle daemon config tool. It follows the fleet-wide
+`SigmaOS-hypridle` — SigmaOS idle daemon config tool. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
