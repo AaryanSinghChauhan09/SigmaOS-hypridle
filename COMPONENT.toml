@@ -3,7 +3,7 @@ name = "SigmaOS-hypridle"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS idle daemon config tool"
+description = "Idle daemon config tool"
 license = "GPL-3.0-or-later"
 upstream = []
 

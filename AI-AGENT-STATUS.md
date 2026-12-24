@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-hypridle
-- **Description:** SigmaOS idle daemon config tool
+- **Description:** Idle daemon config tool
 - **Implementation:** Rust — 4 source file(s), ~722 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2

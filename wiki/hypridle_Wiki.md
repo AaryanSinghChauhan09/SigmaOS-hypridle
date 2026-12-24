@@ -1,6 +1,6 @@
 # SigmaOS-hypridle Component Wiki
 
-SigmaOS idle daemon config tool
+Idle daemon config tool
 
 ## Component contract
 

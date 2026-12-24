@@ -1,6 +1,6 @@
 # SigmaOS-hypridle
 
-- **Description:** SigmaOS idle daemon config tool
+- **Description:** Idle daemon config tool
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~712 non-empty LOC
 - **Tests:** `tests/` present
